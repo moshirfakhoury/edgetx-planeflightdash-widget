@@ -1,3 +1,5 @@
+**Now TX16S MK3 Version Available**
+
 **Overview**
 
 FlightDash For Planes is a modern telemetry dashboard widget for EdgeTX 2.11+ transmitters, designed specifically for fixed-wing aircraft and FPV planes. Built for radios such as the RadioMaster TX16S, the widget delivers a clean flight interface with real-time telemetry, animated model image slideshows, trim visualization, timer monitoring, receiver data, transmitter voltage, and flight status information — all optimized for quick readability while flying.
